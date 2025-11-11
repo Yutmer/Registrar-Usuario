@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Agregar datos usando HTML, CSS y JavaScript</title>
+	<link rel="stylesheet" type="text/css" href="estilos.css">
+</head>
+<body>
+	<div class="contenedor">
+		<div class="registro_datos">
+			<form id="formulario">
+				<div class="registro_elemento">
+					<label for="nombre">nombre:</label>
+					<input type="text" id="nombre" placeholder="Ingrese nombre" required>
+				</div>
+				<div class="registro_elemento">
+					<label for="apellido">apellido:</label>
+					<input type="text" id="apellido" placeholder="Ingrese apellido" required>
+				</div>
+				<div class="contenedor_boton">
+					<button class="boton" onclick="registrarUsuario()">+ agregar</button>
+				</div>
+			</form>
+		</div>
+		<div class="mostrar_datos">
+			<table>
+				<tr>
+					<th>nombre</th>
+					<th>apellido</th>
+				</tr>
+				<tr id="lista-usuarios">
+					
+				</tr>
+			</table>
+		</div>
+	</div>
+
+	<script src="app.js"></script>
+</body>
+</html>
